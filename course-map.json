@@ -453,9 +453,17 @@
         },
         {
           "number": 33,
-          "title": "从 Run 事件到可信记忆：构建可审计、可幂等的写入链路",
+          "title": "分层记忆抽取与存储架构——记忆分类定义、双轨抽取、冲突消解与分层入库",
           "path": "chapters/chapter_08_agent_memory/lesson_33_memory_write",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-33-memory-write",
+              "title": "第 33 课技术方案与随课资料",
+              "path": "chapters/chapter_08_agent_memory/lesson_33_memory_write/learning-materials",
+              "status": "released",
+              "web_url": "https://github.com/shanggqm/compass/blob/lesson-33-checkpoint-20261210/docs/guides/lessons/lesson-33.md"
+            }
+          ]
         },
         {
           "number": 34,
