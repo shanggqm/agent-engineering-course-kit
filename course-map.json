@@ -467,9 +467,17 @@
         },
         {
           "number": 34,
-          "title": "从向量 Top-K 到 Recall Contract：让记忆在正确 Step 进入 Context",
+          "title": "多源记忆的自适应检索与应用——任务路由、分层混合检索、上下文组装与推理融合",
           "path": "chapters/chapter_08_agent_memory/lesson_34_memory_recall",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-34-memory-recall",
+              "title": "第 34 课技术方案与随课资料",
+              "path": "chapters/chapter_08_agent_memory/lesson_34_memory_recall/learning-materials",
+              "status": "released",
+              "web_url": "https://github.com/shanggqm/compass/blob/lesson-34-checkpoint-20261211/docs/guides/lessons/lesson-34.md"
+            }
+          ]
         },
         {
           "number": 35,
