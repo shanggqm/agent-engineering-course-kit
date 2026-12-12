@@ -481,9 +481,17 @@
         },
         {
           "number": 35,
-          "title": "从个性化功能到 MemoryOps：证明记忆有用、无害、可纠正、可删除",
+          "title": "MemoryOps——记忆可观测管理、评测调优、演化与遗忘",
           "path": "chapters/chapter_08_agent_memory/lesson_35_memory_ops",
-          "assets": []
+          "assets": [
+            {
+              "id": "lesson-35-memoryops",
+              "title": "第 35 课技术方案、原型与随课资料",
+              "path": "chapters/chapter_08_agent_memory/lesson_35_memory_ops/learning-materials",
+              "status": "released",
+              "web_url": "https://github.com/shanggqm/compass/blob/lesson-35-checkpoint-20261213/docs/guides/lessons/lesson-35.md"
+            }
+          ]
         }
       ]
     },

@@ -8,6 +8,7 @@
 
 - [在线浏览课件与资料（GitHub Pages）](https://shanggqm.github.io/compass/)
 - [查看完整课程规格文档（mai-specs）](https://github.com/shanggqm/compass/tree/main/mai-specs)
+- [第 35 课 · MemoryOps 跟练与资料](chapters/chapter_08_agent_memory/lesson_35_memory_ops/README.md) · [离线技术方案与交互原型](chapters/chapter_08_agent_memory/lesson_35_memory_ops/learning-materials/)
 
 ## 快速开始
 
